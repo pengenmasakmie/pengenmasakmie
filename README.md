@@ -17,31 +17,6 @@ Mahasiswa Teknik Geodesi Universitas Diponegoro | GIS • Remote Sensing • Web
 
 ---
 
-## 💼 Work Experience
-
-### POI Verificator - MAPID
-
-**November 2026**
-
-### GIS Analyst — MAPID
-
-**September 2026**
-
-* Worked on a Point of Interest (POI) data cleansing project for nutrition services at PT Ajinomoto Indonesia.
-* Converted approximately 7,000 POI data points from CSV to GeoJSON format for data visualization purposes.
-
-
-### Assistant Surveyor — East Jakarta Administrative City Land Office
-
-**January 2026 — 1 Month**
-
-* Participated in land surveying and mapping activities.
-* Assisted with the land parcel measurement process in the East Jakarta Administrative City area.
-* Served as an assistant surveyor during land parcel measurements in the Ciracas district, East Jakarta.
-* Supported the collection and processing of measurement data.
-
----
-
 # 🧩 Geospatial Technology Stack
 
 ## 🖥️ Backend & API
