@@ -90,73 +90,6 @@ Mahasiswa Teknik Geodesi Universitas Diponegoro | GIS • Remote Sensing • Web
 
 ---
 
-# 🧠 Spatial Analysis
-
-Beberapa analisis geospasial yang sedang dipelajari dan dikembangkan:
-
-* 🟢 **Buffer Analysis**
-* 🔵 **Proximity / Nearest Distance**
-* 🟠 **Network Analysis**
-* 🟣 **Isochrone Analysis**
-* 🔴 **Heatmap / Spatial Density**
-* 🟡 **Raster Analysis**
-* 🛰️ **Remote Sensing Analysis**
-* 🤖 **Machine Learning for Geospatial Data**
-* 📊 **Spatial Data Visualization**
-
----
-
-# 🎯 Fokus Minat di Bidang Geodesi
-
-### 🛰️ Remote Sensing
-
-Analisis citra satelit seperti Landsat dan Sentinel-2, termasuk:
-
-* Land Use / Land Cover Classification
-* Change Detection
-* NDVI
-* NBR
-* dNBR
-* Vegetation Analysis
-
-### 🗺️ Geographic Information System
-
-* Spatial Analysis
-* WebGIS
-* Spatial Database
-* Geospatial Programming
-* Spatial Data Visualization
-
-### 📸 Fotogrametri
-
-* UAV Photogrammetry
-* Structure from Motion
-* Image Processing
-* Aerial Triangulation
-* Orthomosaic
-
-### 📐 Survei & Geodesi
-
-* Terrestrial Surveying
-* Engineering Survey
-* Land Survey
-* Spatial Measurement
-
--# 🧠 Spatial Analysis
-
-Beberapa analisis geospasial yang sedang dipelajari dan dikembangkan:
-
-* 🟢 **Buffer Analysis**
-* 🔵 **Proximity / Nearest Distance**
-* 🟠 **Network Analysis**
-* 🟣 **Isochrone Analysis**
-* 🔴 **Heatmap / Spatial Density**
-* 🟡 **Raster Analysis**
-* 🛰️ **Remote Sensing Analysis**
-* 🤖 **Machine Learning for Geospatial Data**
-* 📊 **Spatial Data Visualization**
-
----
 
 # 🚀 Project Portfolio
 
@@ -169,19 +102,7 @@ Berikut adalah daftar proyek yang telah saya kerjakan, mencakup pengembangan apl
 | 3 | Chloropleth Map Bekasi City | Project ini memanfaatkan data spasial administrasi Kota Bekasi berformat GeoJSON yang memuat batas wilayah beserta atribut jumlah penduduk, serta data lokasi café untuk menganalisis pola persebarannya. | Python, GeoPandas, LeafMap, Matplotlib, MapClassify | <a href="https://github.com/makinoharuy/Chloropleth-Map-Bekasi-City-Python-based">View Project</a> |
 
 
-
 ---
-
-### 🛠️ Technologies & Tools
-
-- **Programming:** Python
-- **Data Analysis:** Pandas, NumPy
-- **Geospatial:** GeoPandas, Shapely, QGIS, ArcGIS
-- **Version Control:** Git, GitHub
-
----
-
-*This repository contains a collection of my projects, experiments, and learning journey in geospatial technology and data analysis.*
 
 # 📫 Connect With Me
 
