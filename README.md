@@ -1,9 +1,3 @@
-<h1 align="center">Halo, Saya Adnan Yusuf Hartawan 👋</h1>
-
-<h3 align="center">
-Mahasiswa Teknik Geodesi Universitas Diponegoro | GIS • Remote Sensing • WebGIS
-</h3>
-
 <p align="center">
   <img src="https://img.shields.io/badge/Universitas%20Diponegoro-1E3A5F?style=for-the-badge&logo=readthedocs&logoColor=white" />
   <img src="https://img.shields.io/badge/Geospatial%20Analysis-2E8B57?style=for-the-badge&logo=googleearth&logoColor=white" />
