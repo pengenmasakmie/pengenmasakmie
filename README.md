@@ -1,16 +1,3 @@
-<p align="center">
-  <img src="https://img.shields.io/badge/Universitas%20Diponegoro-1E3A5F?style=for-the-badge&logo=readthedocs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Geospatial%20Analysis-2E8B57?style=for-the-badge&logo=googleearth&logoColor=white" />
-  <img src="https://img.shields.io/badge/Undergraduate-orange?style=for-the-badge" />
-</p>
-
----
-
-* 📫 **Email:** [adnanyusufhartawan06@gmail.com](mailto:adnanyusufhartawan06@gmail.com)
-* 💼 **LinkedIn:** https://www.linkedin.com/in/adnanyusufh/
-
----
-
 # 🧩 Geospatial Technology Stack
 
 ## 🖥️ Backend & API
