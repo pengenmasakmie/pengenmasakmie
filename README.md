@@ -1,51 +1,68 @@
-# 🧩 Geospatial Technology Stack
+<h2 align="center">🧩 Geospatial Technology Stack</h2>
 
-## 🖥️ Backend & API
+### 🖥️ Backend & API
 
-<p>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/REST%20API-02569B?style=for-the-badge&logo=fastapi&logoColor=white" />
+<p align="center">
+  <img src="https://cdn.simpleicons.org/nodedotjs" height="42" alt="Node.js" title="Node.js" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/express/000000/ffffff" height="42" alt="Express.js" title="Express.js" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/openapiinitiative" height="42" alt="REST API" title="REST API" />
 </p>
 
----
+<br/>
 
-## 🐍 Geospatial Processing & Data Analysis
+### 🐍 Geospatial Processing & Data Analysis
 
-<p>
-  <img src="https://img.shields.io/badge/Rasterio-2D5F7B?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/GeoPandas-139C5A?style=for-the-badge&logo=geopandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" />
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+<p align="center">
+  <img src="https://cdn.simpleicons.org/python" height="42" alt="Python" title="Python" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/geopandas" height="42" alt="GeoPandas" title="GeoPandas" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/pandas/150458/ffffff" height="42" alt="Pandas" title="Pandas" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/numpy/013243/4DABCF" height="42" alt="NumPy" title="NumPy" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/plotly/3F4F75/ffffff" height="42" alt="Plotly" title="Plotly" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/scikitlearn" height="42" alt="Scikit-learn" title="Scikit-learn" />
+  &nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/Rasterio-2D5F7B?style=for-the-badge" height="32" alt="Rasterio" />
 </p>
 
----
+<br/>
 
-## 🗺️ Web Mapping & Frontend
+### 🗺️ Web Mapping & Frontend
 
-<p>
-  <img src="https://img.shields.io/badge/MapLibre%20GL%20JS-3966D8?style=for-the-badge&logo=maplibre&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenStreetMap-7EBC6F?style=for-the-badge&logo=openstreetmap&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+<p align="center">
+  <img src="https://cdn.simpleicons.org/maplibre" height="42" alt="MapLibre GL JS" title="MapLibre GL JS" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/openstreetmap" height="42" alt="OpenStreetMap" title="OpenStreetMap" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/html5" height="42" alt="HTML5" title="HTML5" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/css" height="42" alt="CSS3" title="CSS3" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/javascript" height="42" alt="JavaScript" title="JavaScript" />
 </p>
 
-## 🗃️ Spatial Database & GIS Platform
+<br/>
 
-<p>
-  <img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostGIS-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/QGIS-589632?style=for-the-badge&logo=qgis&logoColor=white" />
-  <img src="https://img.shields.io/badge/Google%20Earth%20Engine-4285F4?style=for-the-badge&logo=googleearth&logoColor=white" />
-  <img src="https://img.shields.io/badge/GeoServer-2E8B57?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/MAPID-FF7A00?style=for-the-badge" />
+### 🗃️ Spatial Database & GIS Platform
+
+<p align="center">
+  <img src="https://cdn.simpleicons.org/postgresql" height="42" alt="PostgreSQL" title="PostgreSQL" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/qgis" height="42" alt="QGIS" title="QGIS" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/googleearthengine" height="42" alt="Google Earth Engine" title="Google Earth Engine" />
+  &nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/PostGIS-4169E1?style=for-the-badge" height="32" alt="PostGIS" />
+  &nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/GeoServer-2E8B57?style=for-the-badge" height="32" alt="GeoServer" />
+  &nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/MAPID-FF7A00?style=for-the-badge" height="32" alt="MAPID" />
 </p>
-
----
-
 
 # 🚀 Project Portfolio
 
