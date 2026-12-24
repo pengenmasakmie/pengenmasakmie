@@ -72,8 +72,6 @@
 
 # 🚀 Project Portfolio
 
-Berikut adalah daftar proyek yang telah saya kerjakan, mencakup pengembangan aplikasi, pengolahan data, dan teknologi geospasial.
-
 | No. | Nama Project | Deskripsi | Tech Stack | Link Project |
 |:---:|---|---|---|---|
 | 1 | GeoClean | Sistem validasi dan pembersihan data geospasial secara otomatis untuk mendeteksi kesalahan atribut dan geometri. | Python, Streamlit, GeoPandas, Pandas, Shapely | <a href="https://github.com/makinoharuy/CodeAlpha_GeoClean">View Project</a> |
@@ -101,6 +99,6 @@ Berikut adalah daftar proyek yang telah saya kerjakan, mencakup pengembangan apl
 
 <p align="center">
   <i>
-    Building geospatial solutions through GIS, Remote Sensing, Spatial Analysis, and Web Mapping for Larping Purpose.
+    Building geospatial solutions through GIS, Remote Sensing, Spatial Analysis, and Web Mapping for Larping Purpose (nganggur banget butuh kerjaan plis) .
   </i>
 </p>
