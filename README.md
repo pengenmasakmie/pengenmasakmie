@@ -37,6 +37,8 @@
 <p align="center">
   <img src="https://cdn.simpleicons.org/maplibre" height="42" alt="MapLibre GL JS" title="MapLibre GL JS" />
   &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/leaflet" height="42" alt="Leaflet.js" title="Leaflet.js" />
+  &nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/openstreetmap" height="42" alt="OpenStreetMap" title="OpenStreetMap" />
   &nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/html5" height="42" alt="HTML5" title="HTML5" />
@@ -55,11 +57,15 @@
   &nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/qgis" height="42" alt="QGIS" title="QGIS" />
   &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/arcgis" height="42" alt="ArcGIS" title="ArcGIS" />
+  &nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/googleearthengine" height="42" alt="Google Earth Engine" title="Google Earth Engine" />
   &nbsp;&nbsp;
   <img src="https://img.shields.io/badge/PostGIS-4169E1?style=for-the-badge" height="32" alt="PostGIS" />
   &nbsp;&nbsp;
   <img src="https://img.shields.io/badge/GeoServer-2E8B57?style=for-the-badge" height="32" alt="GeoServer" />
+  &nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/SNAP-00549F?style=for-the-badge" height="32" alt="SNAP" />
   &nbsp;&nbsp;
   <img src="https://img.shields.io/badge/MAPID-FF7A00?style=for-the-badge" height="32" alt="MAPID" />
 </p>
