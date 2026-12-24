@@ -78,6 +78,6 @@ Berikut adalah daftar proyek yang telah saya kerjakan, mencakup pengembangan apl
 
 <p align="center">
   <i>
-    Building geospatial solutions through GIS, Remote Sensing, Spatial Analysis, and Web Mapping.
+    Building geospatial solutions through GIS, Remote Sensing, Spatial Analysis, and Web Mapping for Larping Purpose.
   </i>
 </p>
