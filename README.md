@@ -70,6 +70,18 @@
   <img src="https://img.shields.io/badge/MAPID-FF7A00?style=for-the-badge" height="32" alt="MAPID" />
 </p>
 
+<br/>
+
+### 🤖 u know what im saying
+
+<p align="center">
+  <img src="https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge" height="32" alt="ChatGPT" title="ChatGPT" />
+  &nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" height="32" alt="Gemini" title="Gemini" />
+  &nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" height="32" alt="Claude" title="Claude" />
+</p>
+
 # 🚀 Project Portfolio
 
 | No. | Nama Project | Deskripsi | Tech Stack | Link Project |
