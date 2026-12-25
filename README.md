@@ -1,4 +1,4 @@
-<h2 align="center">🧩 Geospatial Technology Stack</h2>
+<h2 align="center">haik</h2>
 
 ### 🖥️ Backend & API
 
