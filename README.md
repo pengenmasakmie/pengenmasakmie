@@ -72,14 +72,16 @@
 
 <br/>
 
-### 🤖 u know what im saying eheheh
+### 🤖 ya begitulahh
 
 <p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/0/04/ChatGPT_logo.svg" height="42" alt="ChatGPT" title="ChatGPT" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/0/04/ChatGPT_logo.svg" width="56" height="56" alt="ChatGPT" title="ChatGPT" />
   &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/gemini-color.svg" height="42" alt="Gemini" title="Gemini" />
+  <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/gemini-color.svg" width="56" height="56" alt="Gemini" title="Gemini" />
   &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/claude-color.svg" height="42" alt="Claude" title="Claude" />
+  <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/claude-color.svg" width="56" height="56" alt="Claude" title="Claude" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/githubcopilot/000000/ffffff" width="56" height="56" alt="GitHub Copilot" title="GitHub Copilot" />
 </p>
 
 # 🚀 Project Portfolio
