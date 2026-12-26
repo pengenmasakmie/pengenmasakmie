@@ -95,21 +95,21 @@
 
 ---
 
-# 📫 Connect With Me
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=pengenmasakmie&theme=github_dark" alt="Ringkasan profil GitHub" width="100%" />
 
 <p>
-  <a href="mailto:adnanyusufhartawan06@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://linkedin.com/in/adnanyusufh">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://instagram.com/adnanyusuf06">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
+  <img src="https://github-stats-extended.vercel.app/api?username=pengenmasakmie&show_icons=true&include_all_commits=true&hide_border=true&bg_color=00000000&title_color=0EA5E9&icon_color=10B981&text_color=64748B" alt="Statistik GitHub" height="170" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=pengenmasakmie&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&title_color=0EA5E9&text_color=64748B" alt="Bahasa pemrograman paling dominan" height="170" />
 </p>
 
----
+<img src="https://streak-stats.demolab.com/?user=pengenmasakmie&hide_border=true&background=00000000&ring=0EA5E9&fire=10B981&currStreakLabel=0EA5E9&sideLabels=64748B&currStreakNum=64748B&sideNums=64748B&dates=94A3B8" alt="GitHub streak" />
+
+</div>
+
 
 <p align="center">
   <i>
